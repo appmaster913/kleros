@@ -23,7 +23,7 @@
     "test": "solidity-coverage",
     "test:coveralls": "coveralls --verbose < ./coverage/lcov.info",
     "cz": "kathari cz",
-    "build": "truffle compile"
+    "build": "node init && truffle compile"
   },
   "commitlint": {
     "extends": [
